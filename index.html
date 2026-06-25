@@ -26,6 +26,12 @@
 
   .section-label { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #8a8478; margin: 24px 0 10px; }
 
+  .program-card { background: white; border: 1px solid #e8e2d9; border-radius: 14px; padding: 16px 18px; margin-bottom: 24px; }
+  .program-title { font-family: Georgia, serif; font-weight: 700; font-size: 1rem; color: #2d2a24; margin-bottom: 10px; }
+  .program-list { list-style: none; counter-reset: prog-counter; padding: 0; margin: 0; }
+  .program-list li { counter-increment: prog-counter; font-size: 0.88rem; color: #4a4740; padding: 5px 0; display: flex; align-items: baseline; gap: 8px; }
+  .program-list li::before { content: counter(prog-counter) "."; font-weight: 600; color: #7a9e7e; min-width: 16px; }
+
   .item-card { background: white; border: 1px solid #e8e2d9; border-radius: 14px; padding: 13px 14px; margin-bottom: 8px; }
   .item-card.taken { background: #f2f8f2; border-color: #b5cdb7; }
   .item-card.open-slot { border-style: dashed; border-color: #d4cfc7; }
@@ -98,6 +104,19 @@
   </div>
   <div class="content" id="main-content">
     <div id="error-banner" class="error-banner" style="display:none">⚠️ Keine Verbindung zur Datenbank – bitte Seite neu laden.</div>
+
+    <div class="program-card">
+      <div class="program-title">🎵 Programm</div>
+      <ol class="program-list">
+        <li>Die Sonne und du</li>
+        <li>Nette Begegnung</li>
+        <li>Kaktus</li>
+        <li>Adiemus</li>
+        <li>Württemberger Lied</li>
+        <li>Kookaburra Kanon</li>
+      </ol>
+    </div>
+
     <div class="progress-wrap"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
     <div class="progress-label" id="progress-label">Lädt …</div>
     <div id="sections-container"></div>
